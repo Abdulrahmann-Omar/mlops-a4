@@ -24,4 +24,24 @@ This repository contains a GitHub Actions CI/CD pipeline for an ML project. The 
 The pipeline uses `branches-ignore: [main]` so it runs on every push to all branches **except** main. PRs targeting main still trigger the workflow.
 
 ## Successful Run
-The screenshot in the PDF report shows a green check mark confirming all steps passed successfully.
+
+**Run summary — green check, Status: Success**
+![Run Summary](image.png)
+
+**All steps passed**
+![Steps Detail](image%20copy.png)
+
+---
+
+## Appendix — CLI Commands Used
+
+I used GitHub CLI instead of the GUI to practice git properly.
+
+```bash
+git config --global user.email "my-email@example.com"
+git config --global user.name "Abdulrahman Omar"
+git checkout -b dev
+git add .
+git commit -m "add CI pipeline to make the env be ready"
+gh repo create mlops-a4 --public --source=. --remote=origin --push
+```
